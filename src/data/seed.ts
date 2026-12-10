@@ -253,7 +253,7 @@ const vitaleHours = stdWeek('08:00', '18:00', ['12:00', '13:00'], ['08:00', '12:
 export function buildTenants(): Record<string, TenantData> {
   const aurora = buildTenant({
     id: 'aurora', name: 'Studio Aurora', slug: 'aurora', category: 'Salão de beleza',
-    phone: '(11) 98765-2210', address: 'Rua das Acácias, 128 · Moema, São Paulo/SP',
+    phone: '(94) 98102-8614', address: 'Rua das Acácias, 128 · Moema, São Paulo/SP',
     accent: '#a34a6d', hours: auroraHours,
     pros: [
       { name: 'Ana Souza', occupation: 'Cabeleireira', bio: 'Especialista em coloração e cortes autorais, 12 anos de experiência.', color: '#c25e7c', commission: 40, hours: auroraHours, serviceKeys: ['corte', 'coloracao', 'tratamento'] },
@@ -308,7 +308,7 @@ export function buildTenants(): Record<string, TenantData> {
 
   const navalha = buildTenant({
     id: 'navalha', name: 'Navalha de Ouro', slug: 'navalhadeouro', category: 'Barbearia',
-    phone: '(21) 97711-8432', address: 'Av. Atlântica, 2040 · Copacabana, Rio de Janeiro/RJ',
+    phone: '(94) 98102-8614', address: 'Av. Atlântica, 2040 · Copacabana, Rio de Janeiro/RJ',
     accent: '#b07c22', hours: navalhaHours,
     pros: [
       { name: 'Zé Duarte', occupation: 'Barbeiro', bio: 'Fundador da casa. Clássicos da navalha e cortes tradicionais.', color: '#b07c22', commission: 45, hours: navalhaHours, serviceKeys: ['classico', 'navalhado', 'infantil', 'barba', 'combo', 'pigmentacao'] },
@@ -354,7 +354,7 @@ export function buildTenants(): Record<string, TenantData> {
 
   const vitale = buildTenant({
     id: 'vitalle', name: 'Clínica Vitalle', slug: 'vitalle', category: 'Fisioterapia & Pilates',
-    phone: '(31) 99123-4567', address: 'Rua Pernambuco, 890 · Savassi, Belo Horizonte/MG',
+    phone: '(94) 98102-8614', address: 'Rua Pernambuco, 890 · Savassi, Belo Horizonte/MG',
     accent: '#3a6ea5', hours: vitaleHours,
     pros: [
       { name: 'Dra. Paula Ferraz', occupation: 'Fisioterapeuta', bio: 'Especialista em ortopedia e reabilitação esportiva. CREFITO-4 12345.', color: '#3a6ea5', commission: 50, hours: vitaleHours, serviceKeys: ['ortopedica', 'rpg', 'drenagem', 'avaliacao'] },
